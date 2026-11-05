@@ -44,12 +44,22 @@
       "iconURL": "https://raw.githubusercontent.com/matoujin/LiveContainer-duo/main/sidestore/icons/kazumi.png",
       "tintColor": "#E85D4C",
       "beta": true,
-      "version": "2.4.2-duo4",
-      "versionDate": "2026-10-27",
-      "versionDescription": "右侧栏搜索按钮移至底部并保留左侧顶栏搜索图标，避开 iPhone Duo 右上角系统状态栏药丸。",
-      "downloadURL": "https://ghfast.top/https://github.com/matoujin/Kazumi-duo/releases/download/duo-latest/Kazumi_duo_2.4.2-duo4_ios27.1.ipa",
-      "size": 29624034,
+      "version": "2.4.2-duo5",
+      "versionDate": "2026-11-05",
+      "versionDescription": "无镜像签名凭据时搜索/评论回退 api.bgmapi.com；关 NSFW 过滤；首页加「里番」。",
+      "downloadURL": "https://ghfast.top/https://github.com/matoujin/Kazumi-duo/releases/download/duo-latest/Kazumi_duo_2.4.2-duo5_ios27.1.ipa",
+      "size": 29625875,
       "versions": [
+        {
+          "version": "2.4.2-duo5",
+          "buildVersion": "20407",
+          "date": "2026-11-05",
+          "localizedDescription": "无镜像签名凭据时搜索/评论回退 api.bgmapi.com；关 NSFW 过滤；首页加「里番」。",
+          "downloadURL": "https://ghfast.top/https://github.com/matoujin/Kazumi-duo/releases/download/duo-latest/Kazumi_duo_2.4.2-duo5_ios27.1.ipa",
+          "size": 29625875,
+          "minOSVersion": "16.1",
+          "sha256": "ede257a21814ed760703546f64248f6cf7f6aa1d81f7bda9c553ed5dbf2e7f28"
+        },
         {
           "version": "2.4.2-duo4",
           "buildVersion": "20406",
@@ -198,6 +208,16 @@
     }
   ],
   "news": [
+    {
+      "title": "Kazumi 2.4.2-duo5：镜像回退+里番",
+      "identifier": "kazumi-2.4.2-duo5-2026-11-05",
+      "caption": "无签名凭据走 api.bgmapi.com；关 NSFW；首页加里番。下拉刷新源即可更新。",
+      "date": "2026-11-05",
+      "tintColor": "#E85D4C",
+      "url": "https://github.com/matoujin/Kazumi-duo/releases/tag/duo-latest",
+      "appID": "com.example.kazumi.duo",
+      "notify": true
+    },
     {
       "title": "立绘屏保 1.0-duo7：背景、摄像头、脖子",
       "identifier": "rigscreen-1.0-duo7-2026-10-29",
