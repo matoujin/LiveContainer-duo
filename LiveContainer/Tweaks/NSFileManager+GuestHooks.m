@@ -12,8 +12,8 @@
 __attribute__((used)) static const char kLCAppGroupNilSafeMarker[] = "LC_APPGROUP_NILSAFE_v2";
 
 BOOL isolateAppGroup = NO;
+static NSString *extensionParentContainerPath;
 void* webKitHeader = 0;
-
 // While appGroupID / bootstrap probe system containers, skip guest remapping and
 // call through to the real NSFileManager implementation (post-swizzle: hook_*).
 static atomic_int gLCAppGroupProbePassThrough = 0;
@@ -46,6 +46,12 @@ static NSString *LCFallbackAppGroupRoot(void) {
         return nil;
     }
     return [NSString stringWithFormat:@"%s/Documents/Data/AppGroup", lcHome];
+}
+
+void NSFMGuestExtensionHooksInit(NSString *parentContainerPath) {
+    extensionParentContainerPath = parentContainerPath;
+    isolateAppGroup = [NSUserDefaults.guestContainerInfo[@"isolateAppGroup"] boolValue];
+    swizzle(NSFileManager.class, @selector(containerURLForSecurityApplicationGroupIdentifier:), @selector(hook_containerURLForSecurityApplicationGroupIdentifier:));
 }
 
 void NSFMGuestHooksInit(void) {
@@ -101,9 +107,15 @@ void NSFMGuestHooksInit(void) {
 
     NSString *pathString = nil;
     if (isolateAppGroup) {
-        const char *home = getenv("HOME");
-        if (home && home[0] != '\0') {
-            pathString = [NSString stringWithFormat:@"%s/LCAppGroup/%@", home, groupIdentifier];
+        NSString *homePath = extensionParentContainerPath;
+        if (homePath.length == 0) {
+            const char *home = getenv("HOME");
+            if (home && home[0] != '\0') {
+                homePath = @(home);
+            }
+        }
+        if (homePath.length > 0) {
+            pathString = [NSString stringWithFormat:@"%@/LCAppGroup/%@", homePath, groupIdentifier];
         }
     } else if (NSUserDefaults.lcAppGroupPath.length > 0) {
         pathString = [NSString stringWithFormat:@"%@/LiveContainer/Data/AppGroup/%@", NSUserDefaults.lcAppGroupPath, groupIdentifier];
