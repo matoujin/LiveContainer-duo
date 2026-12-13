@@ -13,25 +13,25 @@
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "磊 金 (matoujin) / LiveContainer Team",
       "subtitle": "iPhone Duo 适配的 LiveContainer+SideStore 合并包",
-      "localizedDescription": "面向 iPhone Duo / iOS 27.1 的 LiveContainer + 内置 SideStore 免签合并包（duo-latest）。用于在 LiveContainer 场景下运行/管理其他应用。\n\n构建：Xcode 27.1 / iphoneos27.1，MinimumOSVersion 16.1。",
+      "localizedDescription": "面向 iPhone Duo / iOS 27.x 的 LiveContainer + 内置 SideStore 免签合并包（duo-latest）。用于在 LiveContainer 场景下运行/管理其他应用。\n\n构建：Xcode 27.2，MinimumOSVersion 16.1。",
       "iconURL": "https://raw.githubusercontent.com/matoujin/LiveContainer-duo/main/sidestore/icons/livecontainer.png",
       "tintColor": "#0784FC",
       "beta": true,
-      "version": "3.8.12-duo4",
-      "versionDate": "2026-10-26",
-      "versionDescription": "duo-latest：LiveContainer+SideStore iPhone Duo / iOS 27.1 免签包。",
+      "version": "3.8.15-duo1",
+      "versionDate": "2026-12-13",
+      "versionDescription": "同步上游 LiveContainer 3.8.15（Security.framework 签名器、Helper Process v2）+ SideStore 2026-12-06 nightly，Xcode 27.2 构建。",
       "downloadURL": "https://ghfast.top/https://github.com/matoujin/LiveContainer-duo/releases/download/duo-latest/LiveContainer+SideStore_duo_ios27.1.ipa",
-      "size": 24115066,
+      "size": 21979285,
       "versions": [
         {
-          "version": "3.8.12-duo4",
-          "buildVersion": "3.8.12.20261026b",
-          "date": "2026-10-26",
-          "localizedDescription": "duo-latest：LiveContainer+SideStore iPhone Duo / iOS 27.1 免签包。",
+          "version": "3.8.15-duo1",
+          "buildVersion": "3.8.15.20261213",
+          "date": "2026-12-13",
+          "localizedDescription": "同步上游 LiveContainer 3.8.15（Security.framework 签名器、Helper Process v2）+ SideStore 2026-12-06 nightly，Xcode 27.2 构建。",
           "downloadURL": "https://ghfast.top/https://github.com/matoujin/LiveContainer-duo/releases/download/duo-latest/LiveContainer+SideStore_duo_ios27.1.ipa",
-          "size": 24115066,
+          "size": 21979285,
           "minOSVersion": "16.1",
-          "sha256": "c9865250daa938421a442f2d033d8257c311f98aa74a6685468dbeedcaf8c8f1"
+          "sha256": "ed14119ced8b4bfa59668378165d4568a8ab3c685a252cba6f5c599957d66ba1"
         }
       ]
     },
@@ -44,12 +44,22 @@
       "iconURL": "https://raw.githubusercontent.com/matoujin/LiveContainer-duo/main/sidestore/icons/kazumi.png",
       "tintColor": "#E85D4C",
       "beta": true,
-      "version": "2.4.2-duo5",
-      "versionDate": "2026-11-05",
-      "versionDescription": "无镜像签名凭据时搜索/评论回退 api.bgmapi.com；关 NSFW 过滤；首页加「里番」。",
-      "downloadURL": "https://ghfast.top/https://github.com/matoujin/Kazumi-duo/releases/download/duo-latest/Kazumi_duo_2.4.2-duo5_ios27.1.ipa",
-      "size": 29625875,
+      "version": "2.5.0-duo1",
+      "versionDate": "2026-12-13",
+      "versionDescription": "同步上游 Kazumi 2.5.0（Flutter 3.50.3、media_kit、弹幕时间轴修复、Bangumi ECH 鉴权重构），保留 Duo 适配、无凭据镜像回退与里番开关。",
+      "downloadURL": "https://ghfast.top/https://github.com/matoujin/Kazumi-duo/releases/download/duo-latest/Kazumi_duo_2.5.0-duo1_ios27.1.ipa",
+      "size": 29459658,
       "versions": [
+        {
+          "version": "2.5.0-duo1",
+          "buildVersion": "20501",
+          "date": "2026-12-13",
+          "localizedDescription": "同步上游 Kazumi 2.5.0（Flutter 3.50.3、media_kit、弹幕时间轴修复、Bangumi ECH 鉴权重构），保留 Duo 适配、无凭据镜像回退与里番开关。",
+          "downloadURL": "https://ghfast.top/https://github.com/matoujin/Kazumi-duo/releases/download/duo-latest/Kazumi_duo_2.5.0-duo1_ios27.1.ipa",
+          "size": 29459658,
+          "minOSVersion": "16.1",
+          "sha256": "f0c3f41aaea4897ce821b9320a8ca8580edc755a20d4f61ee0de1abe6c29df18"
+        },
         {
           "version": "2.4.2-duo5",
           "buildVersion": "20407",
@@ -208,6 +218,26 @@
     }
   ],
   "news": [
+    {
+      "title": "LiveContainer+SideStore 3.8.15-duo1",
+      "identifier": "livecontainer-3.8.15-duo1-2026-12-13",
+      "caption": "同步上游 3.8.15（Security.framework 签名器、Helper Process v2）与 12/06 SideStore nightly，Xcode 27.2 构建。",
+      "date": "2026-12-13",
+      "tintColor": "#0784FC",
+      "url": "https://github.com/matoujin/LiveContainer-duo/releases/tag/duo-latest",
+      "appID": "com.kdt.livecontainer",
+      "notify": true
+    },
+    {
+      "title": "Kazumi 2.5.0-duo1：同步上游 2.5.0",
+      "identifier": "kazumi-2.5.0-duo1-2026-12-13",
+      "caption": "升级 Flutter 3.50.3、media_kit 与弹幕/Bangumi 修复，保留 Duo 右侧栏、镜像回退与里番。下拉刷新源即可更新。",
+      "date": "2026-12-13",
+      "tintColor": "#E85D4C",
+      "url": "https://github.com/matoujin/Kazumi-duo/releases/tag/duo-latest",
+      "appID": "com.example.kazumi.duo",
+      "notify": true
+    },
     {
       "title": "Kazumi 2.4.2-duo5：镜像回退+里番",
       "identifier": "kazumi-2.4.2-duo5-2026-11-05",
