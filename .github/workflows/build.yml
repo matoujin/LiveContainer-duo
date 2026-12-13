@@ -2,7 +2,13 @@ name: Xcode - Build
 
 on: 
   push:
+    paths-ignore:
+      - 'sidestore/**'
+      - '**.md'
   pull_request:
+    paths-ignore:
+      - 'sidestore/**'
+      - '**.md'
   workflow_dispatch:
     inputs: 
       release__nightly:
