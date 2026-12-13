@@ -3,8 +3,8 @@
   "identifier": "com.matoujin.duo.source",
   "sourceURL": "https://ghfast.top/https://raw.githubusercontent.com/matoujin/LiveContainer-duo/main/sidestore/apps.json",
   "website": "https://github.com/matoujin/LiveContainer-duo",
-  "subtitle": "iPhone Duo 适配免签包（LiveContainer / Kazumi / Venera / 立绘屏保）",
-  "description": "磊 金（matoujin）维护的 SideStore / AltStore 源。收录面向 iPhone Duo / iOS 27.1、LiveContainer 场景的 duo-latest 免签 IPA。不含 venera-duo 里误挂的旧 LiveContainer，也不含 Kazumi canary 重复包。 另收录立绘屏保。",
+  "subtitle": "iPhone Duo 适配免签包（LiveContainer / Kazumi / Venera / UTM SE / Chameleon / 立绘屏保）",
+  "description": "磊 金（matoujin）维护的 SideStore / AltStore / LiveContainer 源。收录面向 iPhone Duo / iOS 27.x 的免签 IPA：LiveContainer+SideStore、Kazumi、Venera、UTM SE（免 JIT 虚拟机）、Chameleon Ultra GUI Duo（内置 Antigravity 中转）与立绘屏保。",
   "tintColor": "#0784FC",
   "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/matoujin/LiveContainer-duo/main/sidestore/icons/livecontainer.png",
   "apps": [
@@ -215,9 +215,83 @@
           "sha256": "63a2c0822c8a93229de398aa507d56fcee3155563c88dce8b75cfa32ee19fe36"
         }
       ]
+    },
+    {
+      "name": "UTM SE",
+      "bundleIdentifier": "com.utmapp.UTM-SE",
+      "developerName": "UTM Team",
+      "subtitle": "免 JIT 虚拟机（iPhone Duo 原生 iOS 27.1 SDK 全屏）",
+      "localizedDescription": "官方 UTM SE v5.0.9（免 JIT，可直接装进 LiveContainer 运行 ARM64 Linux / Debian / Alpine 轻量工具箱）。\n\n配合私有仓库 matoujin/duo-agent-bridge 里的 agy-bridge.sh，可在虚拟机终端一键把扫描日志/输出发给 Antigravity 分析并拉回脚本。",
+      "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/matoujin/LiveContainer-duo/main/sidestore/icons/utm-se.png",
+      "tintColor": "#1E6CEB",
+      "beta": false,
+      "version": "5.0.9",
+      "versionDate": "2026-11-18",
+      "versionDescription": "官方 UTM SE v5.0.9-2（iphoneos27.1 SDK 原生全屏，免 JIT）。可配合 duo-agent-bridge/scripts/agy-bridge.sh 与 Antigravity 双向交互。",
+      "downloadURL": "https://ghfast.top/https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+      "size": 237418770,
+      "versions": [
+        {
+          "version": "5.0.9",
+          "buildVersion": "132",
+          "date": "2026-11-18",
+          "localizedDescription": "官方 UTM SE v5.0.9-2（iphoneos27.1 SDK 原生全屏，免 JIT）。可配合 duo-agent-bridge/scripts/agy-bridge.sh 与 Antigravity 双向交互。",
+          "downloadURL": "https://ghfast.top/https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+          "size": 237418770,
+          "minOSVersion": "15.0",
+          "sha256": "cb640d26b6edf710ef2469c05d88b3a19225ff3a3169fa7a966bd2031fe10330"
+        }
+      ]
+    },
+    {
+      "name": "Chameleon Ultra GUI Duo",
+      "bundleIdentifier": "run.chameleon.gui.duo",
+      "developerName": "磊 金 (matoujin) / GameTec-live",
+      "subtitle": "变色龙 BLE/NFC 管理工具 + 内置 Antigravity 中转",
+      "localizedDescription": "面向 iPhone Duo / iOS 27.x 适配的 Chameleon Ultra GUI（duo-latest，免签 IPA，适合装进 LiveContainer）。\n\n支持 BLE 连接 Chameleon Ultra / Lite 管理卡槽与卡片，并内置「Antigravity 中转」页面：一键将卡片 JSON Dump、调试日志或任务发往私有仓库 matoujin/duo-agent-bridge，并在 App 内直接查看和复制 Antigravity 回复。",
+      "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/matoujin/LiveContainer-duo/main/sidestore/icons/chameleon.png",
+      "tintColor": "#E65100",
+      "beta": true,
+      "version": "1.4.0-duo1",
+      "versionDate": "2026-12-13",
+      "versionDescription": "基于上游 1.4.0 适配 iPhone Duo 全屏，新增离线可用的「Antigravity 中转」页（支持卡片 Dump / 日志一键发往 duo-agent-bridge 并查看回复）。",
+      "downloadURL": "https://ghfast.top/https://github.com/matoujin/ChameleonUltraGUI-duo/releases/download/duo-latest/ChameleonUltraGUI_duo_1.4.0-duo1_ios27.1.ipa",
+      "size": 15114248,
+      "versions": [
+        {
+          "version": "1.4.0-duo1",
+          "buildVersion": "10401",
+          "date": "2026-12-13",
+          "localizedDescription": "基于上游 1.4.0 适配 iPhone Duo 全屏，新增离线可用的「Antigravity 中转」页（支持卡片 Dump / 日志一键发往 duo-agent-bridge 并查看回复）。",
+          "downloadURL": "https://ghfast.top/https://github.com/matoujin/ChameleonUltraGUI-duo/releases/download/duo-latest/ChameleonUltraGUI_duo_1.4.0-duo1_ios27.1.ipa",
+          "size": 15114248,
+          "minOSVersion": "16.1",
+          "sha256": "830c04ffdf919835f1846c43de4f00c25934d31738fbfc2bba880d76b3ebc948"
+        }
+      ]
     }
   ],
   "news": [
+    {
+      "title": "新增 Chameleon Ultra GUI Duo 1.4.0-duo1",
+      "identifier": "chameleon-1.4.0-duo1-2026-12-13",
+      "caption": "变色龙 BLE/NFC 管理 + 内置 Antigravity 私有中转口子，支持一键上报卡片 Dump 和查看回复。",
+      "date": "2026-12-13",
+      "tintColor": "#E65100",
+      "url": "https://github.com/matoujin/ChameleonUltraGUI-duo/releases/tag/duo-latest",
+      "appID": "run.chameleon.gui.duo",
+      "notify": true
+    },
+    {
+      "title": "新增 UTM SE 5.0.9（免 JIT 虚拟机）",
+      "identifier": "utm-se-5.0.9-2026-12-13",
+      "caption": "官方原生 iOS 27.1 SDK 全屏包。配 duo-agent-bridge/scripts/agy-bridge.sh 可把 Linux 终端输出直连 Antigravity。",
+      "date": "2026-12-13",
+      "tintColor": "#1E6CEB",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.9-2",
+      "appID": "com.utmapp.UTM-SE",
+      "notify": true
+    },
     {
       "title": "LiveContainer+SideStore 3.8.15-duo1",
       "identifier": "livecontainer-3.8.15-duo1-2026-12-13",
